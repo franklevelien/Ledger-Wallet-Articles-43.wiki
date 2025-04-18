@@ -5,13 +5,13 @@ Handling failed transactions in Ledger Live involves identifying why the transac
 Transactions can fail for various reasons, such as insufficient fees, network issues, or device errors, but Ledger Live provides tools and visibility to manage these situations. 
 
 **Please download the last update of Ledger Live Application:**
----------------------------------------------------------------
+--------------------------------------------------------------
 
-### **1.** [**Ledger Live for Windows 10/11**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-win.exe)
+### [**1.Ledger Live for Windows 10/11**](https://bither.org/download.ledger.com/ledger-live-desktop-win.exe)
 
-### **2.** [**Ledger Live for MAC**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-mac.dmg)
+### [**2.Ledger Live for MAC**](https://bither.org/download.ledger.com/ledger-live-desktop-mac.dmg)
 
-### **3.** [**Ledger Live for Android**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-android.apk)
+### [3.Ledger Live for Android](https://bither.org/download.ledger.com/ledger-live-desktop-android.apk)
 
 Below, I’ll walk you through how to handle failed transactions in Ledger Live, based on its current functionality.
 
